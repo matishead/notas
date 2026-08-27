@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Notas — Proyecto Semana 3</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Gestor de Notas de Estudiantes</h1>
+    <p>Proyecto de la Semana 3 — Programación III (JavaScript: fundamentos, control y funciones)</p>
+  </header>
+
+  <main class="contenedor">
+    <section>
+      <h2>Reporte de estudiantes</h2>
+      <p>
+        Al cargar la página se te pedirá un estudiante adicional (nombre y tres notas).
+        La tabla se genera una sola vez con JavaScript, sin botones ni eventos:
+        eso lo veremos en las próximas semanas.
+      </p>
+      <table id="tabla-reporte">
+        <thead>
+          <tr>
+            <th>Estudiante</th>
+            <th>Notas</th>
+            <th>Promedio</th>
+            <th>Clasificación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Las filas las genera js/app.js -->
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Resumen</h2>
+      <p id="resumen">(calculando...)</p>
+    </section>
+  </main>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
